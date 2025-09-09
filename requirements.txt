@@ -1,0 +1,9 @@
+# EcoGen has no required dependencies - it uses only Python standard library
+# This file is included for development dependencies
+
+# Development dependencies (install with: pip install -r requirements.txt)
+pytest>=6.0
+pytest-cov
+black
+flake8
+mypy
